@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">KomProbApp</string>
+    <string name="title">Title</string>
+    <string name="description">Description</string>
+    <string name="category">Category</string>
+    <string name="save">Save</string>
+    <string name="close">Close</string>
+    <string name="solved">Problem solved</string>
+    <string name="user_details">User Details</string>
+    <string name="full_name">Full Name</string>
+    <string name="username">Username</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="points">Points</string>
+    <string name="search">Search</string>
+    <string name="filters">Filters</string>
+    <string name="distance">Distance</string>
+    <string name="date">Date</string>
+    <string name="select">Select</string>
+    <string name="apply">Apply</string>
+    <string name="clear">Clear</string>
+    <string name="scoreboard">Scoreboard</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="all_problems">All Problems</string>
+
+
+</resources>

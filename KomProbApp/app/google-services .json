@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460563823969",
+    "project_id": "komprobapp",
+    "storage_bucket": "komprobapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460563823969:android:4d405933d37c8e6c1a1920",
+        "android_client_info": {
+          "package_name": "com.example.komprobapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCol9-3glUHIu5l5eRRqCgQ9oVX7XPmd1o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
